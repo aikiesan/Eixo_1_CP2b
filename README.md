@@ -14,7 +14,7 @@ Apresentação do Eixo 1 do CP2b (Inventário de Resíduos e Mapeamento Tecnoló
 | Primeiro / último slide | Home / End |
 | Abrir num slide | acrescentar `#4` ao link (slide 4) |
 
-Funciona com passadores de slide comuns, que enviam Page Up e Page Down. O vídeo da PILAR-2b (slide 4) toca inteiro, sem som, ao entrar no slide.
+Funciona com passadores de slide comuns, que enviam Page Up e Page Down. O vídeo da PILAR-2b (slide 4) toca inteiro, sem som, ao entrar no slide. No slide 3, o primeiro avanço revela a metade "Como podemos colaborar com os outros eixos?", e o seguinte passa para o slide 4.
 
 ## Usar sem internet
 
@@ -24,12 +24,12 @@ A pasta inteira funciona offline. Basta copiar o repositório para um pendrive, 
 
 1. Capa: Eixo 1 em 2026, com a coordenação de Rubens Lamparelli e Lucas Nakamura Cerejo
 2. Equipe e estrutura
-3. Cronograma de 5 anos: previsto x realizado
+3. Completamos nossas entregas / Como podemos colaborar com os outros eixos?
 4. A PILAR-2b no ar (vídeo)
 5. O que foi para revisão: publicações
 6. Onde a PILAR-2b esteve: eventos de 2026
 7. A ponte com o DBFZ
-8. Conexões com os eixos e plano 2027
+8. Já colaboramos com os eixos, e plano 2027
 9. Obrigado
 
 As notas do apresentador não estão nesta versão pública.
