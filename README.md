@@ -26,11 +26,12 @@ A pasta inteira funciona offline. Basta copiar o repositório para um pendrive, 
 2. Equipe e estrutura
 3. Completamos nossas entregas / Como podemos colaborar com os outros eixos?
 4. A PILAR-2b no ar (vídeo)
-5. O que foi para revisão: publicações
-6. Onde a PILAR-2b esteve: eventos de 2026
-7. A ponte com o DBFZ
-8. Já colaboramos com os eixos, e plano 2027
-9. Obrigado
+5. Arqueia: nossa plataforma laboratorial
+6. O que foi para revisão: publicações
+7. Onde a PILAR-2b esteve: eventos de 2026
+8. A ponte com o DBFZ
+9. Já colaboramos com os eixos, e plano 2027
+10. Obrigado
 
 As notas do apresentador não estão nesta versão pública.
 
